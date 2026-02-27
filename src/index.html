@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Logic Playground</title>
+    <link href="../dist/output.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-gray-100 min-h-screen flex items-center justify-center p-6">
+    <div class="bg-white shadow-xl rounded-2xl w-full max-w-4xl p-8">
+      <h1 class="text-3xl font-bold text-center mb-8 text-indigo-600">
+        JavaScript Logic Playground
+      </h1>
+
+      <!-- This is my Input Section -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <div>
+          <label class="font-semibold">Age</label>
+          <input
+            id="ageInput"
+            type="number"
+            class="w-full mt-2 p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"
+          />
+        </div>
+
+        <div>
+          <label class="font-semibold">Score</label>
+          <input
+            id="scoreInput"
+            type="number"
+            class="w-full mt-2 p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"
+          />
+        </div>
+
+        <div>
+          <label class="font-semibold">Second Score</label>
+          <input
+            id="score1Input"
+            type="number"
+            class="w-full mt-2 p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"
+          />
+        </div>
+
+        <div>
+          <label class="font-semibold">Price</label>
+          <input
+            id="priceInput"
+            type="number"
+            class="w-full mt-2 p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"
+          />
+        </div>
+
+        <div>
+          <label class="font-semibold">Number 1</label>
+          <input
+            id="num1Input"
+            type="number"
+            class="w-full mt-2 p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"
+          />
+        </div>
+
+        <div>
+          <label class="font-semibold">Number 2</label>
+          <input
+            id="num2Input"
+            type="number"
+            class="w-full mt-2 p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"
+          />
+        </div>
+        <div class="flex items-center space-x-3">
+          <input id="memberInput" type="checkbox" class="w-5 h-5" />
+          <label class="font-semibold">Is Member?</label>
+        </div>
+      </div>
+
+      <button
+        onclick="calculate()"
+        class="w-full mt-8 bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition scale-105"
+      >
+        Calculate
+      </button>
+
+      <!-- This is a Output Section -->
+      <div class="mt-10 space-y-3 bg-gray-50 p-6 rounded-xl">
+        <p id="x" class="text-lg"></p>
+        <p id="r" class="text-lg"></p>
+        <p id="y" class="text-lg"></p>
+        <p id="z" class="text-lg"></p>
+        <p id="max" class="text-lg"></p>
+      </div>
+    </div>
+
+    <script src="practice26.js"></script>
+  </body>
+</html>
